@@ -6,9 +6,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="./style.css">
 
-    <!--Para el icono del menú-->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
-    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
+    <!--Para el icono del menú EN LA WEB: https://ionic.io/ionicons  https://ionic.io/ionicons/usage-->
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
 
     <title>Isaac Montero</title>
 </head>
@@ -19,28 +19,63 @@
         <!--Donde va el contenido de la parte superior de la web -->
         <header>
             <a href="#" class="logo">Isaac Montero</a>
-            <ul class="navbar">
+            <ul class="navBar">
                 <li>
-                    <a href="#">Quien Soy</a>
+                    <a href="#">Who I'm</a>
                 </li>
                 <li>
                     <a href="#">CV</a>
                 </li>
                 <li>
-                    <a href="#">Proyectos desatacados</a>
+                    <a href="#">Featured Projects</a>
                 </li>
                 <li>
-                    <a href="#">Contacto</a>
+                    <a href="#">Contact</a>
                 </li>
             </ul>
         </header>
         <!--Es el que va a tener todo el contenido de la web como puede ser el text, botones como mas sobre mi -->
         <div class="contenido">
-            <div class="titulobox">
-                <h2></h2>
+            <div class="tituloBox">
+                <h2>FinTech<br></h2>
+                <!---span Se usa para dar otros styles-->
+                <h2><span>Technological development</span></h2>
+                <h2><span>Financial analysis</span></h2>
+                <h2><span>Investment</span></h2>
+                <p class="frase">My name is Isaac Montero, I’m from Spain and I was born in Cádiz in the south of
+                    Spain in a little town, I have a special interest in technology and financial
+                    analysis.
+                    Over the last years, I’ve invested time in studying the financial markets, and I
+                    discovered that technology is the key for making data driven decisions.
+                </p>
+                <p class="frase">In my last project at the UNIR, I developed a Python based data analysis
+                    application.</p>
+                <a href="#">More about me</a>
             </div>
- 
+            <div class="imgBox">
+                <img src="./img/btc.jpg" alt="fintech">
+            </div>
         </div>
+        <div class="copyRight">
+            <p>&copy;Web personal</p>
+        </div>
+        <ul class="redesSociales">
+            <li>
+                <a href="mailto:isaac.montero@comunidadunir.net">
+                    <ion-icon name="mail-outline"></ion-icon>
+                </a>
+            </li>
+            <li>
+                <a href="https://www.linkedin.com/in/isaac-montero-jimenez-14989b172/" target="_blank">
+                    <ion-icon name="logo-linkedin"></ion-icon>
+                </a>
+            </li>
+            <li>
+                <a href="https://github.com/IsaacMyJ93" target="_blank">
+                    <ion-icon name="logo-github"></ion-icon>
+                </a>
+            </li>
+        </ul>
 
 
     </section>

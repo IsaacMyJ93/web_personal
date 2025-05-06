@@ -1,0 +1,210 @@
+@import url('https://fonts.googleapis.com/css2?family=Cascadia+Mono:ital,wght@0,200..700;1,200..700&family=Lora:ital,wght@0,400..700;1,400..700&display=swap');
+
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: "Lora", serif;
+}
+
+body {
+    background-image: url('./img/fondo.jpg');
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+}
+
+section {
+    /*Posicionamiento relativo al lugar original:
+     El elemento mantiene su espacio en el flujo normal del documento, 
+     pero puedes moverlo sin afectar la posición de otros elementos.*/
+    position: relative;
+    width: 100%;
+    /*Se vera el 100% del alto de la pantalla en ese momento */
+    min-height: 100vh;
+    /*Convierte un contenedor en un flexbox,permitiendo organizar sus 
+     elementos hijos de manera flexible y responsive con propiedades*/
+    display: flex;
+    /*En un contenedor (display:flex) alinea todos los elementos
+     hijos en el centro a lo largo del eje principal (horizontal por defecto)*/
+    justify-content: center;
+    /*Centra los elementos hijos verticalmente (en el eje cruzado). */
+    align-items: center;
+    padding: 100px;
+}
+
+header {
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    width: 100%;
+    /*Primer valor (40px) → Relleno arriba y abajo.  
+     Segundo valor (100px) → Relleno izquierda y derecha*/
+    padding: 40px 100px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header .logo {
+    color: white;
+    /* em es porque la idea es hacerlo responsive*/
+    font-size: 1.5em;
+    text-decoration: none;
+    /* Pone las letras afectadas en MAYUSCULAS*/
+    text-transform: uppercase;
+    background-color: rgb(77, 77, 232);
+    border-radius: 5px;
+    padding: 0 10px;
+    font-family: "Lora", serif;
+    /*Grosor de la letra*/
+    font-weight: 800;
+}
+
+header .logo:hover {
+    color: rgb(77, 77, 232);
+    background: rgb(173, 213, 245);
+    /*Hace que los colores cambien a la velocidad indicada (Guapisimo)*/
+    transition: 2s;
+}
+
+header .navBar {
+    position: relative;
+    display: flex;
+}
+
+header .navBar li {
+    /*Para quitar los puntos a las listas*/
+    list-style: none;
+    margin-left: 30px;
+}
+
+header .navBar li a {
+    text-decoration: none;
+    color:white;
+    font-weight: 600;
+    padding: 10px;
+    font-size: 1em;
+    text-transform: uppercase;
+}
+
+header .navBar li a:hover {
+    transition: 0.5s;
+    border-bottom: 5px solid white;
+  /*Hace que se mueban las (a)*/
+   padding: 2px;
+}
+/****************************************************/
+/**** CONTENIDO DE LA WEB ***************************/
+/****************************************************/
+.contenido{
+    position: relative;
+    width: 90%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-left: 40px;
+}
+.contenido .tituloBox{
+    position: relative;
+    max-width: 600px;
+    text-align: center;
+}
+.contenido .tituloBox h2{
+    margin: 10px;
+    font-size: 2em;
+    text-transform: uppercase;
+    color: white;
+}
+.contenido .tituloBox h2 span{
+    border:2px solid aliceblue;
+    margin: px;
+    background:rgba(77, 77, 232, 0.799);
+    font-weight: 400;
+    border-radius: 10px;
+    padding: 0 5px;
+}
+.contenido .tituloBox p {
+    font-size: 1.8em;
+    line-height: 1.5;
+    color: white;
+    font-family: "Cascadia Mono", sans-serif;
+    font-weight: 500;
+    margin-bottom: 40px;
+}
+.frase {
+    margin: 1em;
+}
+.contenido .tituloBox a{
+    text-decoration: none;
+    text-transform: uppercase;
+    color: white;
+    background:rgb(77, 77, 232);
+    padding: 10px 20px;
+    margin-left: 30px;
+    border-radius: 20px;
+    letter-spacing: 2px;
+}
+.contenido .tituloBox a:hover {
+    color: rgb(20, 20, 224);
+    background: rgb(173, 213, 245);
+    transition: 0.5s;
+}
+.contenido .imgBox {
+    width: 600px;
+    display: flex;
+    /*????? preguntar al profe*/
+    justify-content: flex-end ;
+    padding-right: 50px;
+    margin-top: -50px;
+    z-index: -5;
+}
+.contenido .imgBox img {
+    height: 80vh;
+}
+.contenido .imgBox img:hover{
+    height: 80vh;
+}
+/****************************************************/
+/**** COPY RIGHT ***************************/
+/****************************************************/
+.copyRight{
+    position: absolute;
+    bottom: 0px;
+    left:800px;
+    margin-bottom: 20px;
+    padding: 0 100px 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.copyRight p {
+    color: white;
+    text-align: center;
+    margin-left: 100px;
+}
+/****************************************************/
+/**** REDES SOCIALES ***************************/
+/****************************************************/
+.redesSociales{
+    position: absolute;
+    right: 0px;
+    bottom: 0px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 100px 30px;
+    list-style: none ;
+}
+.redesSociales li{
+    padding: 10px;
+}
+.redesSociales li a {
+    color: white;
+    font-size: 2.5em;
+}
+.redesSociales li a:hover{
+    color: rgb(20, 20, 224);
+    transition: 0.3s;
+}
