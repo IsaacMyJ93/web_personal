@@ -208,3 +208,89 @@ header .navBar li a:hover {
     color: rgb(20, 20, 224);
     transition: 0.3s;
 }
+/****************************************************/
+/**** PROJECTS ***************************/
+/****************************************************/
+
+.container_cards {
+    max-width: 1200px;
+    margin: auto;
+    margin-top: 10px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.card {
+    width: 350px;
+    margin: 20px;
+    transition: all ease 300ms;
+}
+.card a{
+    text-decoration: none;
+    color: black;
+}
+
+.card:hover {
+    width: 350px;
+}
+
+.card .cover {
+    width: 100%;
+    height: 250px;
+    position: relative;
+    overflow: hidden;
+}
+
+.card .cover img {
+    height: 300px;
+    display: block;
+    margin: auto;
+    position: relative;
+    top: 150px;
+    z-index: 1;
+    filter: drop-shadow(5px 5px 4px rgba(0, 0, 0, 0.955));
+    transition: all ease 250ms;
+}
+
+.card:hover .cover img {
+    top: 0px;
+    filter: none;
+}
+
+.card .description {
+    box-shadow: 0 0 40px rgb(171, 235, 164);
+    background:white;
+    margin-top: -5px;
+    padding: 20px;
+    border-radius: 0px 0px 20px 20px;
+    transition: all ease 300ms;
+}
+
+.card:hover .description {
+    padding: 10px;
+}
+
+.card .description h2 {
+    text-transform: uppercase;
+    margin-top: 10px;
+    font-family: "Cascadia Mono", sans-serif;
+    
+}
+
+.card .description input {
+    padding: 10px 40px;
+    margin-top: 20px;
+    margin-left: 25PX;
+    border: none;
+    background:rgb(77, 77, 232);
+    font-size: 20px;
+    cursor: pointer;
+    border-radius: 8px;
+    transition: all ease 300ms;
+}
+
+.card .description input:hover {
+    color: rgb(113, 113, 232);
+    background: rgb(173, 213, 245);
+}
