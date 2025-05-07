@@ -16,6 +16,7 @@ body {
 }
 
 section {
+
     /*Posicionamiento relativo al lugar original:
      El elemento mantiene su espacio en el flujo normal del documento, 
      pero puedes moverlo sin afectar la posición de otros elementos.*/
@@ -82,7 +83,7 @@ header .navBar li {
 
 header .navBar li a {
     text-decoration: none;
-    color:white;
+    color: white;
     font-weight: 600;
     padding: 10px;
     font-size: 1em;
@@ -92,39 +93,45 @@ header .navBar li a {
 header .navBar li a:hover {
     transition: 0.5s;
     border-bottom: 5px solid white;
-  /*Hace que se mueban las (a)*/
-   padding: 2px;
+    /*Hace que se mueban las (a)*/
+    padding: 2px;
 }
+
 /****************************************************/
 /**** CONTENIDO DE LA WEB ***************************/
 /****************************************************/
-.contenido{
+
+.contenido {
     position: relative;
     width: 90%;
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding-left: 40px;
 }
-.contenido .tituloBox{
+
+.contenido .tituloBox {
     position: relative;
     max-width: 600px;
     text-align: center;
+    margin-left: 10em;
 }
-.contenido .tituloBox h2{
+
+.contenido .tituloBox h2 {
     margin: 10px;
     font-size: 2em;
     text-transform: uppercase;
     color: white;
 }
-.contenido .tituloBox h2 span{
-    border:2px solid aliceblue;
-    margin: px;
-    background:rgba(77, 77, 232, 0.799);
+
+.contenido .tituloBox h2 span {
+    border: 2px solid aliceblue;
+    margin: 10px;
+    background: rgba(77, 77, 232, 0.799);
     font-weight: 400;
     border-radius: 10px;
     padding: 0 5px;
 }
+
 .contenido .tituloBox p {
     font-size: 1.8em;
     line-height: 1.5;
@@ -133,61 +140,71 @@ header .navBar li a:hover {
     font-weight: 500;
     margin-bottom: 40px;
 }
+
 .frase {
     margin: 1em;
 }
-.contenido .tituloBox a{
+
+.contenido .tituloBox a {
     text-decoration: none;
     text-transform: uppercase;
     color: white;
-    background:rgb(77, 77, 232);
+    background: rgb(77, 77, 232);
     padding: 10px 20px;
     margin-left: 30px;
     border-radius: 20px;
     letter-spacing: 2px;
 }
+
 .contenido .tituloBox a:hover {
     color: rgb(20, 20, 224);
     background: rgb(173, 213, 245);
     transition: 0.5s;
 }
+
 .contenido .imgBox {
     width: 600px;
     display: flex;
     /*????? preguntar al profe*/
-    justify-content: flex-end ;
+    justify-content: flex-end;
     padding-right: 50px;
     margin-top: -50px;
     z-index: -5;
 }
+
 .contenido .imgBox img {
     height: 80vh;
+    border-radius: 30px 5px;
 }
-.contenido .imgBox img:hover{
+
+.contenido .imgBox img:hover {
     height: 80vh;
 }
+
 /****************************************************/
 /**** COPY RIGHT ***************************/
 /****************************************************/
-.copyRight{
+.copyRight {
     position: absolute;
     bottom: 0px;
-    left:800px;
+    left: 800px;
     margin-bottom: 20px;
     padding: 0 100px 30px;
     display: flex;
     justify-content: center;
     align-items: center;
 }
+
 .copyRight p {
     color: white;
     text-align: center;
     margin-left: 100px;
 }
+
 /****************************************************/
 /**** REDES SOCIALES ***************************/
 /****************************************************/
-.redesSociales{
+.redesSociales {
     position: absolute;
     right: 0px;
     bottom: 0px;
@@ -195,19 +212,23 @@ header .navBar li a:hover {
     justify-content: space-between;
     align-items: center;
     padding: 0 100px 30px;
-    list-style: none ;
+    list-style: none;
 }
-.redesSociales li{
+
+.redesSociales li {
     padding: 10px;
 }
+
 .redesSociales li a {
     color: white;
     font-size: 2.5em;
 }
-.redesSociales li a:hover{
+
+.redesSociales li a:hover {
     color: rgb(20, 20, 224);
     transition: 0.3s;
 }
+
 /****************************************************/
 /**** PROJECTS ***************************/
 /****************************************************/
@@ -226,7 +247,8 @@ header .navBar li a:hover {
     margin: 20px;
     transition: all ease 300ms;
 }
-.card a{
+
+.card a {
     text-decoration: none;
     color: black;
 }
@@ -260,7 +282,7 @@ header .navBar li a:hover {
 
 .card .description {
     box-shadow: 0 0 40px rgb(171, 235, 164);
-    background:white;
+    background: white;
     margin-top: -5px;
     padding: 20px;
     border-radius: 0px 0px 20px 20px;
@@ -275,7 +297,7 @@ header .navBar li a:hover {
     text-transform: uppercase;
     margin-top: 10px;
     font-family: "Cascadia Mono", sans-serif;
-    
+
 }
 
 .card .description input {
@@ -283,7 +305,7 @@ header .navBar li a:hover {
     margin-top: 20px;
     margin-left: 25PX;
     border: none;
-    background:rgb(77, 77, 232);
+    background: rgb(77, 77, 232);
     font-size: 20px;
     cursor: pointer;
     border-radius: 8px;
@@ -293,4 +315,37 @@ header .navBar li a:hover {
 .card .description input:hover {
     color: rgb(113, 113, 232);
     background: rgb(173, 213, 245);
+}
+
+/****************************************************/
+/**** FORMULARIO ***************************/
+/****************************************************/
+
+.tituloFormu {
+    margin-top: 5em;
+    margin-bottom: 2em;
+    text-align: center;
+    color: white;
+    font-family: "Cascadia Mono", sans-serif;
+}
+
+#formulario {
+    margin-top: 5em;
+    margin: auto;
+    width: 500px;
+    height: 800px;
+    border: 2px solid white;
+    font-family: "Cascadia Mono", sans-serif;
+}
+
+fieldset {
+    color: white;
+    display: inline-block;
+    margin: 10px;
+    background-color: rgba(0, 0, 0, 0.529);
+}
+
+legend {
+    color: white;
+    font-weight: bolder;
 }
