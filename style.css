@@ -5,6 +5,17 @@
     padding: 0px;
     box-sizing: border-box;
     font-family: "Lora", serif;
+    /*Para quitar los puntos a las listas*/
+    list-style: none;
+    /*quitar el subrayado de los links*/
+    text-decoration: none;
+}
+
+:root {
+    ---azul: rgb(77, 77, 232);
+    ---celeste: rgb(173, 213, 245);
+    ---lilita: rgba(77, 77, 232, 0.799);
+    ---transparente:  rgba(0, 0, 0, 0.529);
 }
 
 body {
@@ -52,10 +63,9 @@ header .logo {
     color: white;
     /* em es porque la idea es hacerlo responsive*/
     font-size: 1.5em;
-    text-decoration: none;
     /* Pone las letras afectadas en MAYUSCULAS*/
     text-transform: uppercase;
-    background-color: rgb(77, 77, 232);
+    background-color: var(---azul);
     border-radius: 5px;
     padding: 0 10px;
     font-family: "Lora", serif;
@@ -64,8 +74,8 @@ header .logo {
 }
 
 header .logo:hover {
-    color: rgb(77, 77, 232);
-    background: rgb(173, 213, 245);
+    color: var(---azul);
+    background: var(---celeste);
     /*Hace que los colores cambien a la velocidad indicada (Guapisimo)*/
     transition: 2s;
 }
@@ -76,13 +86,10 @@ header .navBar {
 }
 
 header .navBar li {
-    /*Para quitar los puntos a las listas*/
-    list-style: none;
     margin-left: 30px;
 }
 
 header .navBar li a {
-    text-decoration: none;
     color: white;
     font-weight: 600;
     padding: 10px;
@@ -124,9 +131,9 @@ header .navBar li a:hover {
 }
 
 .contenido .tituloBox h2 span {
-    border: 2px solid aliceblue;
+    border: 2px solid white;
     margin: 10px;
-    background: rgba(77, 77, 232, 0.799);
+    background: var(---azul);
     font-weight: 400;
     border-radius: 10px;
     padding: 0 5px;
@@ -146,10 +153,9 @@ header .navBar li a:hover {
 }
 
 .contenido .tituloBox a {
-    text-decoration: none;
     text-transform: uppercase;
     color: white;
-    background: rgb(77, 77, 232);
+    background: var(---azul);
     padding: 10px 20px;
     margin-left: 30px;
     border-radius: 20px;
@@ -157,8 +163,8 @@ header .navBar li a:hover {
 }
 
 .contenido .tituloBox a:hover {
-    color: rgb(20, 20, 224);
-    background: rgb(173, 213, 245);
+    color: var(---azul);
+    background: var(---celeste);
     transition: 0.5s;
 }
 
@@ -225,7 +231,7 @@ header .navBar li a:hover {
 }
 
 .redesSociales li a:hover {
-    color: rgb(20, 20, 224);
+    color: var(---azul);
     transition: 0.3s;
 }
 
@@ -305,7 +311,7 @@ header .navBar li a:hover {
     margin-top: 20px;
     margin-left: 25PX;
     border: none;
-    background: rgb(77, 77, 232);
+    background: var(---azul);
     font-size: 20px;
     cursor: pointer;
     border-radius: 8px;
@@ -313,39 +319,98 @@ header .navBar li a:hover {
 }
 
 .card .description input:hover {
-    color: rgb(113, 113, 232);
-    background: rgb(173, 213, 245);
+    color: var(---lilita);
+    background: var(---celeste);
 }
 
 /****************************************************/
 /**** FORMULARIO ***************************/
 /****************************************************/
 
-.tituloFormu {
-    margin-top: 5em;
-    margin-bottom: 2em;
-    text-align: center;
-    color: white;
-    font-family: "Cascadia Mono", sans-serif;
+main{
+    padding: 100px;
 }
 
 #formulario {
+    display: block;
+    /*que siempre tengamos el mismo espacio entre sus elementos*/
+    justify-content: space-around;
     margin-top: 5em;
     margin: auto;
-    width: 500px;
-    height: 800px;
-    border: 2px solid white;
+    align-items: center;
+    width: 70vh;
+    height: 50vh;
     font-family: "Cascadia Mono", sans-serif;
-}
-
-fieldset {
-    color: white;
-    display: inline-block;
-    margin: 10px;
-    background-color: rgba(0, 0, 0, 0.529);
 }
 
 legend {
     color: white;
     font-weight: bolder;
+    text-transform: uppercase;
 }
+
+fieldset {
+    padding: 50px;
+    color: white;
+    letter-spacing: 0.2rem;
+    font-size: 20px;
+    align-items: center;
+    margin: 10px;
+    background-color:var(---transparente);
+    border: none;
+    border-radius: 20px;
+    justify-content: space-around;
+}
+fieldset input{
+    border-radius: 10px;
+    padding: 0.1rem;
+    margin: 0.2rem;
+    display: block;
+}
+/*En todos los inputs saldra una mano*/
+input{
+    cursor: pointer;
+}
+#fintech{
+    border-radius: 10px;
+    color: var(---azul);
+    text-transform: uppercase;
+}
+#comentario{
+    width: 400px;
+    height: 100px;
+    border-radius: 20px;
+    padding: 10px; 
+    justify-content: space-around; 
+}
+#botones{
+    display: inline-block;
+    /*Para darle el lugar como con cordenadas*/
+    position: relative;
+    bottom: 30px;
+    left: 20px;
+    justify-content: space-around;
+}
+.boton{
+    color: black;
+    width: 5rem;
+    margin: 10px; 
+    font-size: 16px;  
+}
+.boton:hover{
+    color: var(---azul);
+    background: var(---celeste);
+    /*Se mueven los botones al usarlos*/
+    border-style: none;
+    transition: all 0.3s;
+
+}
+/**RESPONSIVE***********************************/
+@media (min-width: 576px) and (max-width: 992px) {  
+    /* Estilos para pantallas entre 576px y 992px */
+ #formulario{
+   /* todo el contenido tendra las propiedades de flex-box*/
+    justify-content: flex-start;
+ }  
+
+}  

@@ -33,51 +33,52 @@
         </ul>
     </header>
     <main>
-        <div class="tituloFormu">
-            <h2>Formulario</h2>
-        </div>
+
+
         <form action="mailto:isaac.montero@comunidadunir.net" method="post" id="formulario">
             <fieldset>
-                <legend>DATOS PERSONALES</legend>
-                <label for="nombre" class="ditails nombre">Nombre:
+                <legend>Datos personales</legend>
+                <label for="nombre">Nombre
+                    <input type="text" name="nombre" id="nombre" required>
                 </label>
-                <input type="text" name="nombre" id="nombre" required>
 
-                <label for="apellidos" class="ditails nombre">Apellidos
+                <label for="apellidos">Apellidos
+                    <input type="text" name="apellidos" id="apellidos" required>
                 </label>
-                <input type="text" name="apellidos" id="apellidos" required>
 
-                <label for="direccion" class="ditails nombre">Dirección Postal:</label>
-                <input type="text" name="calle" id="calle" placeholder="Calle">
-                <input type="text" name="numero" id="numero" placeholder="N°">
-                <input type="text" name="piso" id="piso" placeholder="Piso">
-                <input type="text" name="cp" id="cp" placeholder="Cod Postal">
-                <input type="text" name="ciuada" id="ciuadan" placeholder="Ciudad">
+                <label for="direccion">Dirección
+                    <input type="text" name="calle" id="calle" placeholder="Calle">
+                    <input type="text" name="numero" id="numero" placeholder="N°">
+                    <input type="text" name="piso" id="piso" placeholder="Piso">
+                    <input type="text" name="cp" id="cp" placeholder="Cod Postal">
+                    <input type="text" name="ciuada" id="ciuadan" placeholder="Ciudad">
+                </label>
 
-                <label for="email" class="ditails nombre">Correo Electrónico:</label>
-                <input type="email" name="email" id="email" required>
+                <label for="email">Email
+                    <input type="email" name="email" id="email" required>
+                </label>
+
             </fieldset>
-            <fieldset>
+            <fieldset class="fintech">
                 <legend>Fintech</legend>
-                <label for="fintech">Selecciona en que puedo ayudarte:
-                    <select name="fintech" id="fintech">
-                        <option value="1">- - - - - - - - - -</option>
-                        <option value="2">Bitcoin</option>
-                        <option value="3">Forex</option>
-                        <option value="4">Stock</option>
-                    </select>
-                </label>
+                <label for="fintech">En que te puedo ayudar</label>
+                <select name="fintech" id="fintech">
+                    <option value="1">- - - - - - - - - -</option>
+                    <option value="2">Bitcoin</option>
+                    <option value="3">Forex</option>
+                    <option value="4">Stock</option>
+                </select>
             </fieldset>
             <fieldset>
-                <legend>COMENTARIOS</legend>
-                <textarea name="comentarios" id="comentarios" placeholder="En que puedo mejorar, si has
-                tenido alguna queja con los servicion..."></textarea>
+                <legend>comenta</legend>
+                <textarea name="comentarios" id="comentario" placeholder="En que puedo mejorar, si has tenido alguna queja con los servicion..."></textarea>
+                <div id="botones">
+                    <input type="submit" value="Enviar" class="boton">
+                    <input type="reset" value="Borrar" class="boton">
+                </div>
             </fieldset>
-            <div id="botones">
-                <input type="submit" value="Enviar" class="boton">
-                <input type="reset" value="Borrar" class="boton">
-            </div>
         </form>
+
     </main>
     <!---Footer-->
     <div class="copyRight">
