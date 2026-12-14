@@ -1,124 +1,100 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="en">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="shortcut icon" href="./img/favicon.png" type="image/x-icon">
+    <meta name="description" content="A selection of Isaac Montero's software development, database, UML and web projects." data-i18n-content="projectsDescription">
+    <link rel="shortcut icon" href="./img/favicon.jpeg" type="image/x-icon">
     <link rel="stylesheet" href="./style.css">
-
-    <!--Para el icono del menú EN LA WEB: https://ionic.io/ionicons  https://ionic.io/ionicons/usage-->
     <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
     <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
-
-    <title>Featured Projects</title>
+    <title data-i18n="projectsTitle">Projects | Isaac Montero</title>
 </head>
 
 <body>
-    <section>
-        <header>
-            <a href="./index.html" class="logo">Isaac Montero</a>
+    <header>
+        <a href="./index.html" class="logo">Isaac Montero</a>
+        <nav aria-label="Main navigation" data-i18n-aria-label="mainNavigation">
             <ul class="navBar">
-                <li>
-                    <a href="#">Who I'm</a>
-                </li>
-                <li>
-                    <a href="#">CV</a>
-                </li>
-                <li>
-                    <a href="./project.html">Featured Projects</a>
-                </li>
-                <li>
-                    <a href="./formulario.html">Contact</a>
-                </li>
+                <li><a href="./index.html#about" data-i18n="about">About</a></li>
+                <li><a href="./project.html" aria-current="page" data-i18n="projects">Projects</a></li>
+                <li><a href="./formulario.html" data-i18n="contact">Contact</a></li>
             </ul>
-        </header>
+        </nav>
+    </header>
+    <main class="page-shell projects-page">
+        <div class="page-intro">
+            <p class="eyebrow" data-i18n="selectedWork">Selected work</p>
+            <h1 data-i18n="projects">Projects</h1>
+            <p data-i18n="projectsIntro">A selection of projects from my studies in software development and data.</p>
+        </div>
         <div class="container_cards">
-            <!--Primera carta-->
-            <div class="card">
-                <a href="https://isaacmyj93.github.io/Actividad-2_Web-Corporativa-HTML-y-CSS-v2-1/" target="_blank">
-
+            <article class="card">
+                <a href="https://call-inversion-frontend.vercel.app/" target="_blank" rel="noopener noreferrer">
                     <div class="cover">
-                        <img src="./img/llmm.jpg" alt="lenguaje de marcas">
+                        <img src="./img/call-inversion.jpeg" alt="Call Inversion investment simulator preview" loading="lazy" data-i18n-alt="callInversionAlt">
                     </div>
                     <div class="description">
-                        <h2>Lenguaje de marcas</h2>
-                        <p>I have a website with different sections and a form, touch on Breaking and Bad, I encourage
-                            you to take a look.</p>
-                        <input type="button" value="VER CONTENIDO">
+                        <h2 data-i18n="callInversionTitle">Investment Simulator - Capstone Project</h2>
+                        <p data-i18n="callInversionDescription">A full-stack investment simulator that uses risk-parity algorithms to build diversified portfolios and project compound growth and market downturn scenarios.</p>
+                        <span class="card-link"><span data-i18n="viewProject">View project</span> <span aria-hidden="true">↗</span></span>
                     </div>
-
                 </a>
-            </div>
-            <!--Segunda carta-->
-            <div class="card">
-                <a href="https://isaacmyj93.github.io/Programacion_java_jdbc/" target="_blank">
+            </article>
+            <article class="card">
+                <a href="https://github.com/IsaacMyJ93/gasolineras-etl-jdbc.git" target="_blank" rel="noopener noreferrer">
                     <div class="cover">
-                        <img src="./img/programacion.jpg" alt="programacion">
-
+                        <img src="./img/programacion.jpg" alt="Java programming project preview" loading="lazy" data-i18n-alt="fuelEtlAlt">
                     </div>
                     <div class="description">
-                        <h2>Programacion</h2>
-                        <p>I have a connection to a database with JDBC and several methods called CRUD, with which from
-                            the console
-                            with Java you can Create, Read, Update and Delete data from the database,
-                            ideal for applications that need these functions.</p>
-                        <input type="button" value="VER CONTENIDO">
+                        <h2 data-i18n="fuelEtlTitle">Fuel Prices ETL · Java · JDBC</h2>
+                        <p data-i18n="fuelEtlDescription">An ETL pipeline built with Java, JDBC, and Apache POI to process official fuel-price spreadsheets from Spain’s Ministry for the Ecological Transition and Demographic Challenge and load the data into a normalized MariaDB database.</p>
+                        <span class="card-link"><span data-i18n="viewProject">View project</span> <span aria-hidden="true">↗</span></span>
                     </div>
                 </a>
-            </div>
-            <!--Tercera carta-->
-            <div class="card">
-                <a href="https://isaacmyj93.github.io/BBDD_Biblioteca/" target="_blank">
+            </article>
+            <article class="card">
+                <a href="https://isaacmyj93.github.io/data-science-portfolio/estadistica/actividad-1_Visualizacion_datos_en_R/Limpieza_analisis_visualizacion.html" target="_blank" rel="noopener noreferrer">
                     <div class="cover">
-                        <img src="./img/basedato.jpeg" alt="base de datos">
+                        <img src="./img/estadisticas.jpeg" alt="Data visualization in R project preview" loading="lazy" data-i18n-alt="rVisualizationAlt">
                     </div>
                     <div class="description">
-                        <h2>BBDD</h2>
-                        <p> This year while studying I did a final project that consists of creating a database
-                            design from the E/R diagram, functional diagram and finally taking it to its creation
-                            with different functions and procedures.</p>
-                        <input type="button" value="VER CONTENIDO">
+                        <h2 data-i18n="rVisualizationTitle">Data Visualization in R</h2>
+                        <p data-i18n="rVisualizationDescription">A project for visualizing data in R, including cleaning, analysis, visualization techniques, and a brief interpretation of the findings.</p>
+                        <span class="card-link"><span data-i18n="viewProject">View project</span> <span aria-hidden="true">↗</span></span>
                     </div>
                 </a>
-            </div>
-            <!--Tercera cuarta-->
-            <div class="card">
-                <a href="https://isaacmyj93.github.io/torneo-esports-uml/" target="_blank">
+            </article>
+            <article class="card">
+                <a href="https://isaacmyj93.github.io/torneo-esports-uml/" target="_blank" rel="noopener noreferrer">
                     <div class="cover">
-                        <img src="./img/entorno.jpg" alt="entorno de desarrollo">
+                        <img src="./img/entorno.jpg" alt="eSports tournament UML project preview" loading="lazy" data-i18n-alt="esportsAlt">
                     </div>
                     <div class="description">
-                        <h2>ED</h2>
-                        <p> I have a UML project for a tournament manager for eSports games, 
-                            everything is detailed in the README.md.</p>
-                        <input type="button" value="VER CONTENIDO">
+                        <h2 data-i18n="esportsTitle">eSports tournament · UML</h2>
+                        <p data-i18n="esportsDescription">A UML design project for an eSports tournament manager. The project details are in its README.</p>
+                        <span class="card-link"><span data-i18n="viewProject">View project</span> <span aria-hidden="true">↗</span></span>
                     </div>
                 </a>
-            </div>
+            </article>
         </div>
-         <!----AQUI ESTARIA EL FOOTER-->
-         <div class="copyRight">
-            <p>&copy;Web personal</p>
-        </div>
-        <ul class="redesSociales">
-            <li>
-                <a href="mailto:isaac.montero@comunidadunir.net">
-                    <ion-icon name="mail-outline"></ion-icon>
-                </a>
-            </li>
-            <li>
-                <a href="https://www.linkedin.com/in/isaac-montero-jimenez-14989b172/" target="_blank">
-                    <ion-icon name="logo-linkedin"></ion-icon>
-                </a>
-            </li>
-            <li>
-                <a href="https://github.com/IsaacMyJ93" target="_blank">
-                    <ion-icon name="logo-github"></ion-icon>
-                </a>
-            </li>
-       </ul>
-    </section>
+    </main>
+    <footer class="site-footer">
+        <p class="copyRight">&copy; 2026 Isaac Montero</p>
+        <ul class="redesSociales" aria-label="Social profiles" data-i18n-aria-label="socialProfiles">
+            <li><a href="mailto:isaacmyj.swiss@gmail.com" aria-label="Email Isaac" data-i18n-aria-label="emailIsaac">
+                <ion-icon name="mail-outline" aria-hidden="true"></ion-icon>
+            </a></li>
+            <li><a href="https://www.linkedin.com/in/isaac-montero-fintech" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile" data-i18n-aria-label="linkedinProfile">
+                <ion-icon name="logo-linkedin" aria-hidden="true"></ion-icon>
+            </a></li>
+            <li><a href="https://github.com/IsaacMyJ93" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile" data-i18n-aria-label="githubProfile">
+                <ion-icon name="logo-github" aria-hidden="true"></ion-icon>
+            </a></li>
+        </ul>
+    </footer>
+    <script src="./language.js"></script>
 </body>
 
 </html>

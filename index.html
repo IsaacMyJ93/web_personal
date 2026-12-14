@@ -1,86 +1,63 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="en">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Isaac Montero's portfolio: technology, financial analysis and software development projects." data-i18n-content="indexDescription">
     <link rel="stylesheet" href="./style.css">
-    <link rel="shortcut icon" href="./img/favicon.png" type="image/x-icon">
-
-    <!--Para el icono del menú EN LA WEB: https://ionic.io/ionicons  https://ionic.io/ionicons/usage-->
+    <link rel="shortcut icon" href="./img/favicon.jpeg" type="image/x-icon">
     <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
     <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
-
-    <title>Isaac Montero</title>
+    <title data-i18n="indexTitle">Isaac Montero | Portfolio</title>
 </head>
 
 <body>
-    <!--Lleva todo el contenido de la web-->
-    <section>
-        <!--Donde va el contenido de la parte superior de la web -->
-        <header>
-            <a href="#" class="logo">Isaac Montero</a>
+    <header>
+        <a href="./index.html" class="logo">Isaac Montero</a>
+        <nav aria-label="Main navigation" data-i18n-aria-label="mainNavigation">
             <ul class="navBar">
-                <li>
-                    <a href="#">Who I'm</a>
-                </li>
-                <li>
-                    <a href="#">CV</a>
-                </li>
-                <li>
-                    <a href="./project.html">Featured Projects</a>
-                </li>
-                <li>
-                    <a href="./formulario.html">Contact</a>
-                </li>
+                <li><a href="#about" aria-current="page" data-i18n="about">About</a></li>
+                <li><a href="./project.html" data-i18n="projects">Projects</a></li>
+                <li><a href="./formulario.html" data-i18n="contact">Contact</a></li>
             </ul>
-        </header>
-        <!--Es el que va a tener todo el contenido de la web como puede ser el text, botones como mas sobre mi -->
-        <div class="contenido">
+        </nav>
+    </header>
+    <main class="page-shell" id="about">
+        <section class="contenido" aria-labelledby="intro-title">
             <div class="tituloBox">
-                <h2>FinTech<br></h2>
-                <!---span Se usa para dar otros styles-->
-                <h2><span>Technological development</span></h2>
-                <h2><span>Financial analysis</span></h2>
-                <h2><span>Investment</span></h2>
-                <p class="frase">My name is Isaac Montero, I’m from Spain and I was born in Cádiz in the south of
-                    Spain in a little town, I have a special interest in technology and financial
-                    analysis.
-                    Over the last years, I’ve invested time in studying the financial markets, and I
-                    discovered that technology is the key for making data driven decisions.
-                </p>
-                <p class="frase">In my last project at the UNIR, I developed a Python based data analysis
-                    application.</p>
-                <a href="#">More about me</a>
+                <p class="eyebrow" data-i18n="portfolioEyebrow">Portfolio · FinTech</p>
+                <h1 id="intro-title" data-i18n="homeTitle">Technology meets finance</h1>
+                <p class="hero-lead" data-i18n="homeLead">Software development · Financial analysis · Investment</p>
+                <p class="frase" data-i18n="homeIntro">I’m Isaac Montero, from Cádiz, Spain. I’m interested in technology and financial
+                    analysis. Studying financial markets has shown me how technology can support data-driven
+                    decisions.</p>
+                <p class="frase" data-i18n="homeStudies">I’m currently studying a Data Science degree at UNIR. I invite you to explore my most recent projects.</p>
+                <div class="hero-actions">
+                    <a class="button button-primary" href="./project.html" data-i18n="exploreProjects">Explore my projects</a>
+                    <a class="button button-secondary" href="./formulario.html" data-i18n="getInTouch">Get in touch</a>
+                </div>
             </div>
             <div class="imgBox">
-                <img src="./img/btc.jpg" alt="fintech">
+                <img src="./img/btc.jpg" alt="Bitcoin illustration representing financial technology" data-i18n-alt="bitcoinAlt">
             </div>
-        </div>
-        <!----AQUI ESTARIA EL FOOTER-->
-        <div class="copyRight">
-            <p>&copy;Web personal</p>
-        </div>
-        <ul class="redesSociales">
-            <li>
-                <a href="mailto:isaac.montero@comunidadunir.net">
-                    <ion-icon name="mail-outline"></ion-icon>
-                </a>
-            </li>
-            <li>
-                <a href="https://www.linkedin.com/in/isaac-montero-jimenez-14989b172/" target="_blank">
-                    <ion-icon name="logo-linkedin"></ion-icon>
-                </a>
-            </li>
-            <li>
-                <a href="https://github.com/IsaacMyJ93" target="_blank">
-                    <ion-icon name="logo-github"></ion-icon>
-                </a>
-            </li>
-       </ul>
-
-    </section>
-
+        </section>
+    </main>
+    <footer class="site-footer">
+        <p class="copyRight">&copy; 2026 Isaac Montero</p>
+        <ul class="redesSociales" aria-label="Social profiles" data-i18n-aria-label="socialProfiles">
+            <li><a href="mailto:isaacmyj.swiss@gmail.com" aria-label="Email Isaac" data-i18n-aria-label="emailIsaac">
+                <ion-icon name="mail-outline" aria-hidden="true"></ion-icon>
+            </a></li>
+            <li><a href="https://www.linkedin.com/in/isaac-montero-jimenez-14989b172/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile" data-i18n-aria-label="linkedinProfile">
+                <ion-icon name="logo-linkedin" aria-hidden="true"></ion-icon>
+            </a></li>
+            <li><a href="https://github.com/IsaacMyJ93" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile" data-i18n-aria-label="githubProfile">
+                <ion-icon name="logo-github" aria-hidden="true"></ion-icon>
+            </a></li>
+        </ul>
+    </footer>
+    <script src="./language.js"></script>
 </body>
 
 </html>

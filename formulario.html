@@ -1,107 +1,106 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="en">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact Isaac Montero to discuss technology and projects." data-i18n-content="contactDescription">
     <link rel="stylesheet" href="./style.css">
-    <link rel="shortcut icon" href="./img/favicon.png" type="image/x-icon">
-
-    <!--Para el icono del menú EN LA WEB: https://ionic.io/ionicons  https://ionic.io/ionicons/usage-->
+    <link rel="shortcut icon" href="./img/favicon.jpeg" type="image/x-icon">
     <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
     <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
-
-    <title>Formulario</title>
+    <title data-i18n="contactTitle">Contact | Isaac Montero</title>
 </head>
 
 <body>
     <header>
         <a href="./index.html" class="logo">Isaac Montero</a>
-        <ul class="navBar">
-            <li>
-                <a href="#">Who I'm</a>
-            </li>
-            <li>
-                <a href="#">CV</a>
-            </li>
-            <li>
-                <a href="./project.html">Featured Projects</a>
-            </li>
-            <li>
-                <a href="./formulario.html">Contact</a>
-            </li>
-        </ul>
+        <nav aria-label="Main navigation" data-i18n-aria-label="mainNavigation">
+            <ul class="navBar">
+                <li><a href="./index.html#about" data-i18n="about">About</a></li>
+                <li><a href="./project.html" data-i18n="projects">Projects</a></li>
+                <li><a href="./formulario.html" aria-current="page" data-i18n="contact">Contact</a></li>
+            </ul>
+        </nav>
     </header>
-    <main>
-
-
-        <form action="mailto:isaac.montero@comunidadunir.net" method="post" id="formulario">
+    <main class="page-shell contact-page">
+        <div class="page-intro">
+            <p class="eyebrow" data-i18n="sayHello">Say hello</p>
+            <h1 data-i18n="getInTouch">Get in touch</h1>
+            <p data-i18n="contactIntro">Have a question or want to talk about a project? Send me a message.</p>
+        </div>
+        <form action="https://formspree.io/f/xqpbbpee" method="POST" id="formulario">
             <fieldset>
-                <legend>Datos personales</legend>
-                <label for="nombre">Nombre
-                    <input type="text" name="nombre" id="nombre" required>
-                </label>
-
-                <label for="apellidos">Apellidos
-                    <input type="text" name="apellidos" id="apellidos" required>
-                </label>
-
-                <label for="direccion">Dirección
-                    <input type="text" name="calle" id="calle" placeholder="Calle">
-                    <input type="text" name="numero" id="numero" placeholder="N°">
-                    <input type="text" name="piso" id="piso" placeholder="Piso">
-                    <input type="text" name="cp" id="cp" placeholder="Cod Postal">
-                    <input type="text" name="ciuada" id="ciuadan" placeholder="Ciudad">
-                </label>
-
-                <label for="email">Email
-                    <input type="email" name="email" id="email" required>
-                </label>
-
-            </fieldset>
-            <fieldset class="fintech">
-                <legend>Fintech</legend>
-                <label for="fintech">En que te puedo ayudar</label>
-                <select name="fintech" id="fintech">
-                    <option value="1">- - - - - - - - - -</option>
-                    <option value="2">Bitcoin</option>
-                    <option value="3">Forex</option>
-                    <option value="4">Stock</option>
+                <legend data-i18n="yourMessage">Your message</legend>
+                <label for="nombre" data-i18n="name">Name</label>
+                <input type="text" name="nombre" id="nombre" autocomplete="name" required>
+                <label for="email" data-i18n="email">Email</label>
+                <input type="email" name="email" id="email" autocomplete="email" required>
+                <label for="fintech" data-i18n="topic">Topic</label>
+                <select name="tema" id="fintech">
+                    <option value="" selected disabled data-i18n="chooseTopic">Choose a topic</option>
+                    <option value="technology" data-i18n="technology">Technology</option>
+                    <option value="financial-analysis" data-i18n="financialAnalysis">Financial analysis</option>
+                    <option value="other" data-i18n="other">Other</option>
                 </select>
-            </fieldset>
-            <fieldset>
-                <legend>comenta</legend>
-                <textarea name="comentarios" id="comentario" placeholder="En que puedo mejorar, si has tenido alguna queja con los servicion..."></textarea>
-                <div id="botones">
-                    <input type="submit" value="Enviar" class="boton">
-                    <input type="reset" value="Borrar" class="boton">
-                </div>
+                <label for="comentario" data-i18n="message">Message</label>
+                <textarea name="comentarios" id="comentario" rows="6" placeholder="How can I help?" data-i18n-placeholder="messagePlaceholder" required></textarea>
+                <p class="form-note" data-i18n="formspreeNote">Your message will be sent directly.</p>
+                <button type="submit" class="button button-primary" data-i18n="sendMessage">Send message</button>
+                <p class="form-note" id="form-status" role="status" aria-live="polite"></p>
             </fieldset>
         </form>
-
     </main>
-    <!---Footer-->
-    <div class="copyRight">
-        <p>&copy;Web personal</p>
-    </div>
-    <ul class="redesSociales">
-        <li>
-            <a href="mailto:isaac.montero@comunidadunir.net">
-                <ion-icon name="mail-outline"></ion-icon>
-            </a>
-        </li>
-        <li>
-            <a href="https://www.linkedin.com/in/isaac-montero-jimenez-14989b172/" target="_blank">
-                <ion-icon name="logo-linkedin"></ion-icon>
-            </a>
-        </li>
-        <li>
-            <a href="https://github.com/IsaacMyJ93" target="_blank">
-                <ion-icon name="logo-github"></ion-icon>
-            </a>
-        </li>
-    </ul>
+    <footer class="site-footer">
+        <p class="copyRight">&copy; 2026 Isaac Montero</p>
+        <ul class="redesSociales" aria-label="Social profiles" data-i18n-aria-label="socialProfiles">
+            <li><a href="mailto:isaacmyj.swiss@gmail.com" aria-label="Email Isaac" data-i18n-aria-label="emailIsaac">
+                <ion-icon name="mail-outline" aria-hidden="true"></ion-icon>
+            </a></li>
+            <li><a href="https://www.linkedin.com/in/isaac-montero-jimenez-14989b172/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile" data-i18n-aria-label="linkedinProfile">
+                <ion-icon name="logo-linkedin" aria-hidden="true"></ion-icon>
+            </a></li>
+            <li><a href="https://github.com/IsaacMyJ93" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile" data-i18n-aria-label="githubProfile">
+                <ion-icon name="logo-github" aria-hidden="true"></ion-icon>
+            </a></li>
+        </ul>
+    </footer>
+    <script>
+        const form = document.getElementById("formulario");
+        const status = document.getElementById("form-status");
+        const submitButton = form.querySelector('button[type="submit"]');
 
+        form.addEventListener("submit", async (event) => {
+            event.preventDefault();
+            submitButton.disabled = true;
+            status.textContent = document.documentElement.lang === "es" ? "Enviando..." : "Sending...";
+
+            try {
+                const response = await fetch(form.action, {
+                    method: "POST",
+                    body: new FormData(form),
+                    headers: { Accept: "application/json" }
+                });
+
+                if (!response.ok) {
+                    throw new Error(`Formspree returned ${response.status}`);
+                }
+
+                form.reset();
+                status.textContent = document.documentElement.lang === "es"
+                    ? "Mensaje enviado. ¡Gracias por escribir!"
+                    : "Message sent. Thanks for getting in touch!";
+            } catch (error) {
+                console.error("Could not send contact form:", error);
+                status.textContent = document.documentElement.lang === "es"
+                    ? "No se pudo enviar el mensaje. Inténtalo de nuevo más tarde."
+                    : "The message could not be sent. Please try again later.";
+            } finally {
+                submitButton.disabled = false;
+            }
+        });
+    </script>
+    <script src="./language.js"></script>
 </body>
 
 </html>
