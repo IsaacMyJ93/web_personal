@@ -75,19 +75,11 @@ The pages default to English. `language.js` checks `navigator.language` when eac
 
 To edit a translation, update the matching `data-i18n` key in the HTML and its Spanish text in `language.js`.
 
-## Deployment
-
-The site is published with GitHub Pages at [isaacmyj93.github.io/Landing_Page_Personal](https://isaacmyj93.github.io/Landing_Page_Personal/). To publish an update:
-
-1. Commit and push the changes to the repository's publishing branch.
-2. Check the repository's **Settings → Pages** configuration if the update does not appear.
-3. Allow GitHub Pages a short time to rebuild, then refresh the live site.
-
 ## Connect
 
-- **Portfolio:** [isaacmyj93.github.io/Landing_Page_Personal](https://isaacmyj93.github.io/Landing_Page_Personal/)
+- **Portfolio:** [https://isaacmyj93.github.io/web_personal/](https://isaacmyj93.github.io/web_personal/)
 - **GitHub:** [github.com/IsaacMyJ93](https://github.com/IsaacMyJ93)
-- **LinkedIn:** [Isaac Montero](https://www.linkedin.com/in/isaac-montero-jimenez-14989b172/)
+- **LinkedIn:** [Isaac Montero](https://www.linkedin.com/in/isaac-montero-fintech)
 
 ---
 
