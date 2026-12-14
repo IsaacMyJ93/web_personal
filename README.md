@@ -5,7 +5,7 @@
 ### A digital CV at the intersection of software, data and finance.
 
 <p>
-  <a href="https://isaacmyj93.github.io/Landing_Page_Personal/">
+  <a href="https://isaacmyj93.github.io/web_personal/">
     <img src="https://img.shields.io/badge/Explore%20the%20portfolio-Visit%20website-79e0c3?style=for-the-badge&logo=github&logoColor=08111f" alt="Visit the live portfolio">
   </a>
 </p>
@@ -49,26 +49,6 @@ I am Isaac Montero, from Cádiz, Spain, and I am currently studying Data Science
 - **GitHub Pages** for hosting.
 
 There is no framework, package manager or build step required.
-
-## Run locally
-
-You can preview the site with the VS Code **Live Server** extension, or start a local HTTP server from the project directory.
-
-### Python
-
-```bash
-python -m http.server 8000
-```
-
-On Windows, if `python` is not recognized, try:
-
-```powershell
-py -m http.server 8000
-```
-
-Then open [http://localhost:8000](http://localhost:8000) in your browser. Press `Ctrl+C` in the terminal to stop the server.
-
-Serving the site over HTTP is recommended so the contact form can make its request to Formspree. No dependencies need to be installed.
 
 ## Contact form
 
