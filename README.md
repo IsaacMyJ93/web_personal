@@ -1,6 +1,6 @@
 <div align="center">
 
-# Isaac Montero Jimenez · Personal Portfolio
+# Isaac Montero Jiménez · Personal Portfolio
 
 ### A digital CV at the intersection of software, data and finance.
 
@@ -20,7 +20,7 @@
 
 This repository contains my personal portfolio and digital CV. It introduces my interest in technology, data and financial analysis, and brings together selected projects from my studies in software development and data science.
 
-I am Isaac Montero Jimenez, from Cádiz, Spain, and I am currently studying Data Science at UNIR. I built this site as a simple, accessible place to present my background and the work I am developing.
+I am Isaac Montero Jiménez, from Cádiz, Spain, and I am currently studying Data Science at UNIR. I built this site as a simple, accessible place to present my background and the work I am developing.
 
 ## What you can explore
 
@@ -79,7 +79,7 @@ To edit a translation, update the matching `data-i18n` key in the HTML and its S
 
 - **Portfolio:** [https://isaacmyj93.github.io/web_personal/](https://isaacmyj93.github.io/web_personal/)
 - **GitHub:** [github.com/IsaacMyJ93](https://github.com/IsaacMyJ93)
-- **LinkedIn:** [Isaac Montero Jimenez](https://www.linkedin.com/in/isaac-montero-fintech)
+- **LinkedIn:** [Isaac Montero Jiménez](https://www.linkedin.com/in/isaac-montero-fintech)
 
 ---
 
