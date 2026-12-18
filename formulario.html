@@ -70,10 +70,35 @@
         const status = document.getElementById("form-status");
         const submitButton = form.querySelector('button[type="submit"]');
 
+        const formStatusMessages = {
+            es: {
+                sending: "Enviando...",
+                success: "Mensaje enviado. ¡Gracias por escribir!",
+                error: "No se pudo enviar el mensaje. Inténtalo de nuevo más tarde."
+            },
+            fr: {
+                sending: "Envoi en cours...",
+                success: "Message envoyé. Merci de m'avoir contacté !",
+                error: "Impossible d'envoyer le message. Veuillez réessayer plus tard."
+            },
+            de: {
+                sending: "Wird gesendet...",
+                success: "Nachricht gesendet. Vielen Dank für Ihre Kontaktaufnahme!",
+                error: "Die Nachricht konnte nicht gesendet werden. Bitte versuchen Sie es später erneut."
+            },
+            en: {
+                sending: "Sending...",
+                success: "Message sent. Thanks for getting in touch!",
+                error: "The message could not be sent. Please try again later."
+            }
+        };
+
         form.addEventListener("submit", async (event) => {
             event.preventDefault();
             submitButton.disabled = true;
-            status.textContent = document.documentElement.lang === "es" ? "Enviando..." : "Sending...";
+            const lang = document.documentElement.lang || "en";
+            const messages = formStatusMessages[lang] || formStatusMessages.en;
+            status.textContent = messages.sending;
 
             try {
                 const response = await fetch(form.action, {
@@ -87,14 +112,10 @@
                 }
 
                 form.reset();
-                status.textContent = document.documentElement.lang === "es"
-                    ? "Mensaje enviado. ¡Gracias por escribir!"
-                    : "Message sent. Thanks for getting in touch!";
+                status.textContent = messages.success;
             } catch (error) {
                 console.error("Could not send contact form:", error);
-                status.textContent = document.documentElement.lang === "es"
-                    ? "No se pudo enviar el mensaje. Inténtalo de nuevo más tarde."
-                    : "The message could not be sent. Please try again later.";
+                status.textContent = messages.error;
             } finally {
                 submitButton.disabled = false;
             }
