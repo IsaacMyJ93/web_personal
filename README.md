@@ -10,7 +10,7 @@
   </a>
 </p>
 
-**English and Spanish · Responsive design · Hosted on GitHub Pages**
+**English, Spanish, German and French · Responsive design · Hosted on GitHub Pages**
 
 </div>
 
