@@ -3,13 +3,64 @@
 :root {
     color-scheme: dark;
     --color-bg: #08111f;
+    --color-bg-overlay-start: rgba(8, 17, 31, 0.97);
+    --color-bg-overlay-end: rgba(8, 17, 31, 0.84);
     --color-surface: rgba(15, 27, 45, 0.88);
     --color-surface-light: rgba(24, 40, 62, 0.82);
     --color-text: #f3f6fb;
     --color-muted: #aab8ca;
     --color-accent: #79e0c3;
+    --color-accent-hover: #a1f0dc;
+    --color-accent-text: #071a19;
     --color-border: rgba(190, 211, 235, 0.17);
+    --color-secondary-bg: rgba(8, 17, 31, 0.35);
+    --color-input-bg: rgba(5, 12, 23, 0.62);
+    --color-card-hover-border: rgba(121, 224, 195, 0.55);
+    --color-shadow-hero: rgba(0, 0, 0, 0.34);
+    --color-shadow-card: rgba(0, 0, 0, 0.22);
     --content-width: 1120px;
+}
+
+@media (prefers-color-scheme: light) {
+    :root:not([data-theme="dark"]) {
+        color-scheme: light;
+        --color-bg: #f4f7fb;
+        --color-bg-overlay-start: rgba(244, 247, 251, 0.95);
+        --color-bg-overlay-end: rgba(232, 240, 249, 0.88);
+        --color-surface: rgba(255, 255, 255, 0.92);
+        --color-surface-light: rgba(232, 240, 249, 0.9);
+        --color-text: #0f1b2d;
+        --color-muted: #4b5d75;
+        --color-accent: #0f766e;
+        --color-accent-hover: #115e59;
+        --color-accent-text: #ffffff;
+        --color-border: rgba(15, 27, 45, 0.14);
+        --color-secondary-bg: rgba(255, 255, 255, 0.72);
+        --color-input-bg: rgba(255, 255, 255, 0.9);
+        --color-card-hover-border: rgba(15, 118, 110, 0.45);
+        --color-shadow-hero: rgba(15, 27, 45, 0.14);
+        --color-shadow-card: rgba(15, 27, 45, 0.12);
+    }
+}
+
+:root[data-theme="light"] {
+    color-scheme: light;
+    --color-bg: #f4f7fb;
+    --color-bg-overlay-start: rgba(244, 247, 251, 0.95);
+    --color-bg-overlay-end: rgba(232, 240, 249, 0.88);
+    --color-surface: rgba(255, 255, 255, 0.92);
+    --color-surface-light: rgba(232, 240, 249, 0.9);
+    --color-text: #0f1b2d;
+    --color-muted: #4b5d75;
+    --color-accent: #0f766e;
+    --color-accent-hover: #115e59;
+    --color-accent-text: #ffffff;
+    --color-border: rgba(15, 27, 45, 0.14);
+    --color-secondary-bg: rgba(255, 255, 255, 0.72);
+    --color-input-bg: rgba(255, 255, 255, 0.9);
+    --color-card-hover-border: rgba(15, 118, 110, 0.45);
+    --color-shadow-hero: rgba(15, 27, 45, 0.14);
+    --color-shadow-card: rgba(15, 27, 45, 0.12);
 }
 
 * {
@@ -27,7 +78,7 @@ body {
     flex-direction: column;
     color: var(--color-text);
     background:
-        linear-gradient(115deg, rgba(8, 17, 31, 0.97), rgba(8, 17, 31, 0.84)),
+        linear-gradient(115deg, var(--color-bg-overlay-start), var(--color-bg-overlay-end)),
         url("./img/fondo.jpg") center / cover fixed;
     font-family: "DM Sans", sans-serif;
     line-height: 1.65;
@@ -112,6 +163,39 @@ header .navBar li a[aria-current="page"] {
 header .navBar li a:hover {
     padding: 8px 12px;
     border: 0;
+}
+
+.header-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px;
+}
+
+.theme-toggle {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 7px 12px;
+    color: var(--color-text);
+    border: 1px solid var(--color-border);
+    border-radius: 999px;
+    background: var(--color-surface);
+    font: inherit;
+    font-size: 0.85rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: color 180ms ease, border-color 180ms ease, background-color 180ms ease, transform 180ms ease;
+}
+
+.theme-toggle:hover {
+    color: var(--color-accent);
+    border-color: var(--color-accent);
+    transform: translateY(-1px);
+}
+
+.theme-toggle ion-icon {
+    font-size: 1.05rem;
 }
 
 section {
@@ -208,18 +292,18 @@ section {
 }
 
 .button-primary {
-    color: #071a19;
+    color: var(--color-accent-text);
     background: var(--color-accent);
 }
 
 .button-primary:hover {
-    background: #a1f0dc;
+    background: var(--color-accent-hover);
 }
 
 .button-secondary {
     color: var(--color-text);
     border-color: var(--color-border);
-    background: rgba(8, 17, 31, 0.35);
+    background: var(--color-secondary-bg);
 }
 
 .button-secondary:hover {
@@ -242,7 +326,7 @@ section {
     border-radius: 18px;
     object-fit: cover;
     object-position: center;
-    box-shadow: 0 28px 80px rgba(0, 0, 0, 0.34);
+    box-shadow: 0 28px 80px var(--color-shadow-hero);
 }
 
 .page-intro {
@@ -283,8 +367,8 @@ section {
 .card:hover {
     width: auto;
     transform: translateY(-5px);
-    border-color: rgba(121, 224, 195, 0.55);
-    box-shadow: 0 20px 48px rgba(0, 0, 0, 0.22);
+    border-color: var(--color-card-hover-border);
+    box-shadow: 0 20px 48px var(--color-shadow-card);
 }
 
 .card > a {
@@ -405,7 +489,7 @@ section {
     color: var(--color-text);
     border: 1px solid var(--color-border);
     border-radius: 7px;
-    background: rgba(5, 12, 23, 0.62);
+    background: var(--color-input-bg);
     font: inherit;
     font-size: 1rem;
 }
@@ -496,6 +580,11 @@ button:focus-visible {
 
     header .navBar {
         gap: 2px;
+    }
+
+    .header-actions {
+        width: 100%;
+        justify-content: space-between;
     }
 
     header .navBar li a {

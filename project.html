@@ -7,6 +7,14 @@
     <meta name="description" content="A selection of Isaac Montero Jiménez's software development, database, UML and web projects." data-i18n-content="projectsDescription">
     <link rel="shortcut icon" href="./img/favicon.jpeg" type="image/x-icon">
     <link rel="stylesheet" href="./style.css">
+    <script>
+        try {
+            const savedTheme = localStorage.getItem("theme");
+            if (savedTheme === "light" || savedTheme === "dark") {
+                document.documentElement.dataset.theme = savedTheme;
+            }
+        } catch {}
+    </script>
     <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
     <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
     <title data-i18n="projectsTitle">Projects | Isaac Montero Jiménez</title>
@@ -15,13 +23,19 @@
 <body>
     <header>
         <a href="./index.html" class="logo">Isaac Montero Jiménez</a>
-        <nav aria-label="Main navigation" data-i18n-aria-label="mainNavigation">
-            <ul class="navBar">
-                <li><a href="./index.html#about" data-i18n="about">About</a></li>
-                <li><a href="./project.html" aria-current="page" data-i18n="projects">Projects</a></li>
-                <li><a href="./formulario.html" data-i18n="contact">Contact</a></li>
-            </ul>
-        </nav>
+        <div class="header-actions">
+            <nav aria-label="Main navigation" data-i18n-aria-label="mainNavigation">
+                <ul class="navBar">
+                    <li><a href="./index.html#about" data-i18n="about">About</a></li>
+                    <li><a href="./project.html" aria-current="page" data-i18n="projects">Projects</a></li>
+                    <li><a href="./formulario.html" data-i18n="contact">Contact</a></li>
+                </ul>
+            </nav>
+            <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Switch to light theme">
+                <ion-icon name="sunny-outline" aria-hidden="true"></ion-icon>
+                <span data-theme-label>Light</span>
+            </button>
+        </div>
     </header>
     <main class="page-shell projects-page">
         <div class="page-intro">
@@ -107,6 +121,7 @@
         </ul>
     </footer>
     <script src="./language.js"></script>
+    <script src="./theme.js"></script>
 </body>
 
 </html>

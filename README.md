@@ -27,7 +27,8 @@ I am Isaac Montero Jiménez, from Cádiz, Spain, and I am currently studying Dat
 - **About** — a short introduction and the areas I am interested in.
 - **Projects** — selected work in investment simulation, Java and JDBC, data visualization with R, and UML.
 - **Contact** — a message form that sends submissions through Formspree without opening the visitor's email application.
-- **Automatic language selection** — the site uses the browser's primary language: Spanish for `es` locales and English otherwise.
+- **Automatic language selection** — the site uses the browser's primary language (`es`, `fr`, `de`, or `en`).
+- **Light and dark theme** — follows the browser's color-scheme preference by default and includes a header toggle button to switch themes manually.
 - **Responsive layout** — pages adapt to desktop, tablet and mobile screens.
 
 ## Featured projects
@@ -64,7 +65,8 @@ The form can only be tested against the live service when the site is served ove
 ├── project.html     # Selected projects
 ├── formulario.html  # Contact form
 ├── style.css        # Shared styles and responsive layouts
-├── language.js      # Browser-language detection and Spanish translations
+├── language.js      # Browser-language detection and translations (ES, FR, DE)
+├── theme.js         # Browser color-scheme detection and light/dark toggle
 ├── img/             # Images and favicon
 └── README.md
 ```
